@@ -1,0 +1,31 @@
+html{scroll-behavior:smooth}
+
+/* glass effect */
+.glass{
+    backdrop-filter:blur(16px);
+    background:rgba(255,255,255,0.6);
+}
+
+.dark .glass{
+    background:rgba(20,20,20,0.6);
+}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(40px);transition:all .9s}
+.reveal.active{opacity:1;transform:translateY(0)}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+.card-hover{transition:all .4s}
+.card-hover:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 25px 50px rgba(0,0,0,.2)}
+
+/* gradient hero */
+.hero-bg{
+    background: radial-gradient(circle at 20% 20%,#ff6b35 0%,transparent 40%),
+    radial-gradient(circle at 80% 0%,#ffb199 0%,transparent 40%),
+    radial-gradient(circle at 80% 80%,#ff6b35 0%,transparent 30%);
+}

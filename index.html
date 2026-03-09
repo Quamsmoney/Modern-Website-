@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Ultra – Interactive Demo</title>
+    <!-- =========================== UNICONS ================== -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+
+    <!-- =========================== UNICONS ================== -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-950 dark:text-gray-100">
+
+    <!-- NAVBAR -->
+    <header class="glass border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <div class="font-bold text-xl tracking-wide">NEXORA</div>
+
+            <nav class="hidden md:flex gap-8 text-sm">
+                <a href="#home" class="hover:text-brand">Home</a>
+                <a href="#features" class="hover:text-brand">Features</a>
+                <a href="#dashboard" class="hover:text-brand">Dashboard</a>
+                <a href="#pricing" class="hover:text-brand">Pricing</a>
+                <a href="#contact" class="hover:text-brand">Contact</a>
+            </nav>
+
+            <div class="flex gap-3">
+                <button id="darkToggle" class="border px-3 py-1 rounded">
+                    <!-- <i class="uil uil-moon change-theme" id="theme-button"></i> -->
+                    <i class="uil uil-sun change-theme" id="theme-button"></i>
+                </button>
+                <button id="mobileBtn" class="md:hidden text-2xl">☰</button>
+            </div>
+
+        </div>
+
+        <div id="mobileMenu" class="hidden px-6 pb-6 flex flex-col gap-4 md:hidden">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section id="home" class="hero-bg">
+
+        <div class="max-w-7xl mx-auto px-6 py-28 grid md:grid-cols-2 gap-14 items-center">
+
+            <div class="reveal">
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                Design The Future Of Web Experiences
+                </h1>
+
+                <p class="text-lg opacity-80 mb-8">
+                    A next‑generation landing page demo with advanced UI, animated dashboard widgets, and interactive pricing.
+                </p>
+
+                <div class="flex gap-4">
+                    <a href="#pricing" class="bg-brand text-white px-7 py-3 rounded-lg hover:scale-105 transition">Get Started</a>
+                    <a href="#features" class="border px-7 py-3 rounded-lg hover:bg-white hover:text-black transition">Explore</a>
+                </div>
+
+            </div>
+
+            <div class="reveal">
+                <img class="rounded-xl shadow-2xl" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" />
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+    <section id="features" class="py-28">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-16">Next‑Level Features</h2>
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <div class="p-8 rounded-xl shadow-lg bg-white dark:bg-gray-900 reveal">
+                    <h3 class="font-bold text-xl mb-4">AI Powered UI</h3>
+                    <p>Layouts optimized for modern web interaction and UX trends.</p>
+                </div>
+
+                <div class="p-8 rounded-xl shadow-lg bg-white dark:bg-gray-900 reveal">
+                    <h3 class="font-bold text-xl mb-4">Lightning Performance</h3>
+                    <p>Minimal structure delivering high speed and smooth animations.</p>
+                </div>
+
+                <div class="p-8 rounded-xl shadow-lg bg-white dark:bg-gray-900 reveal">
+                    <h3 class="font-bold text-xl mb-4">Adaptive Design</h3>
+                    <p>Fully responsive layout with mobile‑first architecture.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="py-28 bg-gray-100 dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-20">Live Dashboard Preview</h2>
+
+            <div class="grid md:grid-cols-4 gap-6 mb-10">
+
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow reveal">
+                    <p class="text-sm opacity-60">Users</p>
+                    <h3 id="users" class="text-3xl font-bold">0</h3>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow reveal">
+                    <p class="text-sm opacity-60">Revenue</p>
+                    <h3 id="revenue" class="text-3xl font-bold">0</h3>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow reveal">
+                    <p class="text-sm opacity-60">Orders</p>
+                    <h3 id="orders" class="text-3xl font-bold">0</h3>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow reveal">
+                    <p class="text-sm opacity-60">Growth</p>
+                    <h3 id="growth" class="text-3xl font-bold">0%</h3>
+                </div>
+
+            </div>
+
+
+            <!-- Activity table -->
+            <div class="bg-white dark:bg-gray-800 rounded-xl shadow overflow-hidden reveal">
+
+                <div class="p-6 font-bold border-b">Recent Activity</div>
+
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-gray-100 dark:bg-gray-700">
+                        <tr>
+                            <th class="p-4">User</th>
+                            <th class="p-4">Action</th>
+                            <th class="p-4">Amount</th>
+                            <th class="p-4">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="activityTable"></tbody>
+                    
+                </table>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PRICING -->
+    <section id="pricing" class="py-28">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-20">Flexible Pricing Engine</h2>
+
+            <div class="flex justify-center mb-10">
+                <label class="flex items-center gap-4">
+                    <span>Monthly</span>
+                    <input id="billingToggle" type="checkbox" class="scale-125">
+                    <span>Yearly</span>
+                </label>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- <div class="bg-white dark:bg-gray-900 p-10 rounded-xl shadow-xl reveal"> -->
+                <div class="bg-white dark:bg-gray-900 p-10 rounded-xl shadow-xl card-hover">
+                    <h3 class="text-2xl font-bold mb-3">Starter</h3>
+                    <p id="price1" class="text-4xl font-bold mb-6">&#8358;9,00</p>
+
+                    <ul class="space-y-2 mb-6 text-sm opacity-80">
+                        <li>✔ 5 Projects</li>
+                        <li>✔ Basic Analytics</li>
+                        <li>✔ Community Support</li>
+                    </ul>
+
+                    <button onclick="selectPlan('Starter',9)" class="w-full border py-3 rounded-lg hover:bg-brand hover:text-white transition">Choose Plan</button>
+                </div>
+
+
+                <!-- <div class="bg-brand text-white p-10 rounded-xl shadow-2xl scale-105 reveal"> -->
+                <div class="bg-brand text-white p-10 rounded-xl shadow-2xl scale-105 card-hover">
+                    <h3 class="text-2xl font-bold mb-3">Pro</h3>
+                    <p id="price2" class="text-4xl font-bold mb-6">&#8358;29,000</p>
+
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li>✔ Unlimited Projects</li>
+                        <li>✔ Advanced Analytics</li>
+                        <li>✔ Priority Support</li>
+                        <li>✔ Team Collaboration</li>
+                    </ul>
+
+                    <!-- <button onclick="selectPlan('Pro',29)" class="w-full bg-white text-black py-3 rounded-lg">Choose Plan</button> -->
+                    <button onclick="selectPlan('Pro')" class="w-full bg-white text-black py-3 rounded">Choose Plan</button>
+                </div>
+
+
+                <!-- <div class="bg-white dark:bg-gray-900 p-10 rounded-xl shadow-xl reveal"> -->
+                <div class="bg-white dark:bg-gray-900 p-10 rounded-xl shadow-xl card-hover">
+                    <h3 class="text-2xl font-bold mb-3">Enterprise</h3>
+                    <p id="price3" class="text-4xl font-bold mb-6">&#8358;99,000</p>
+
+                    <ul class="space-y-2 mb-6 text-sm opacity-80">
+                        <li>✔ Dedicated Infrastructure</li>
+                        <li>✔ Custom Integrations</li>
+                        <li>✔ 24/7 Support</li>
+                        <li>✔ Advanced Security</li>
+                    </ul>
+
+                    <!-- <button onclick="selectPlan('Enterprise',99)" class="w-full border py-3 rounded-lg hover:bg-brand hover:text-white transition">Choose Plan</button> -->
+                    <button onclick="selectPlan('Enterprise')" class="w-full border py-3 rounded hover:bg-brand hover:text-white">Choose Plan</button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-28 bg-gray-100 dark:bg-gray-900">
+
+        <div class="max-w-xl mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-12">Contact</h2>
+
+            <form id="contactForm" class="space-y-6">
+
+                <input required placeholder="Name" class="w-full border p-3 rounded">
+                <input required type="email" placeholder="Email" class="w-full border p-3 rounded">
+                <textarea required placeholder="Message" class="w-full border p-3 rounded"></textarea>
+
+                <button class="bg-brand text-white w-full py-3 rounded">Send Message</button>
+
+            </form>
+
+            <p id="formMsg" class="hidden text-green-500 text-center mt-4">Message sent successfully</p>
+
+        </div>
+
+    </section>
+
+
+    <footer class="bg-black text-white text-center py-8">
+        <p>© 2026 Nexora Ultra Experience</p>
+    </footer>
+
+<script src="JS/main.js"></script>
+
+</body>
+</html>
